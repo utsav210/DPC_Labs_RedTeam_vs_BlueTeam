@@ -5,3 +5,6 @@ __pycache__/
 # Logs
 Practical_10_DPC_v2/access.log
 Practical_10_DPC_v2/alerts.log
+
+# Images
+*.png
