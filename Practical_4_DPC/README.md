@@ -53,3 +53,6 @@ Open a new terminal and run the scanner against the target (e.g., localhost).
 ## Files
 -   `scanner.py`: Multi-threaded TCP Connect scanner.
 -   `detector.py`: Scapy-based packet sniffer for detecting SYN scans.
+
+## Author
+Dhirali Darji
