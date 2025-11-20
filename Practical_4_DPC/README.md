@@ -11,6 +11,7 @@ To build a Python port scanner and detect scanning attempts.
 -   Python 3.x
 -   `scapy` library (for Blue Team task)
 -   Root/Sudo privileges (for Blue Team task)
+-   Perform on Kali linux for better results
 
 ## Installation
 
