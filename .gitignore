@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+Practical_10_DPC_v2/access.log
+Practical_10_DPC_v2/alerts.log
